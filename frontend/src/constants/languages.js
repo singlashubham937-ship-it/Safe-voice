@@ -1,0 +1,26 @@
+// All 22 Scheduled Languages of India + English
+// Sorted lexicographically by English display name
+export const INDIA_LANGUAGES = [
+  { code: 'as-IN', label: 'Assamese', native: 'অসমীয়া' },
+  { code: 'bn-IN', label: 'Bengali', native: 'বাংলা' },
+  { code: 'doi-IN', label: 'Dogri', native: 'डोगरी' },
+  { code: 'en-IN', label: 'English', native: 'English' },
+  { code: 'gu-IN', label: 'Gujarati', native: 'ગુજરાતી' },
+  { code: 'hi-IN', label: 'Hindi', native: 'हिंदी' },
+  { code: 'kn-IN', label: 'Kannada', native: 'ಕನ್ನಡ' },
+  { code: 'ks-IN', label: 'Kashmiri', native: 'کٲشُر' },
+  { code: 'kok-IN', label: 'Konkani', native: 'कोंकणी' },
+  { code: 'mai-IN', label: 'Maithili', native: 'मैथिली' },
+  { code: 'ml-IN', label: 'Malayalam', native: 'മലയാളം' },
+  { code: 'mni-IN', label: 'Manipuri', native: 'মৈতৈলোন্' },
+  { code: 'mr-IN', label: 'Marathi', native: 'मराठी' },
+  { code: 'ne-IN', label: 'Nepali', native: 'नेपाली' },
+  { code: 'or-IN', label: 'Odia', native: 'ଓଡ଼ିଆ' },
+  { code: 'pa-IN', label: 'Punjabi', native: 'ਪੰਜਾਬੀ' },
+  { code: 'sa-IN', label: 'Sanskrit', native: 'संस्कृत' },
+  { code: 'sat-IN', label: 'Santali', native: 'ᱥᱟᱱᱛᱟᱲᱤ' },
+  { code: 'sd-IN', label: 'Sindhi', native: 'سنڌي' },
+  { code: 'ta-IN', label: 'Tamil', native: 'தமிழ்' },
+  { code: 'te-IN', label: 'Telugu', native: 'తెలుగు' },
+  { code: 'ur-IN', label: 'Urdu', native: 'اردو' },
+]
